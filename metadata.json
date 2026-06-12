@@ -1,0 +1,6 @@
+{
+  "name": "IntelliMatch",
+  "description": "A clean, modern, and user-friendly general-purpose Java NLP chatbot powered by local machine learning and cosine similarity vector matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
